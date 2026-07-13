@@ -18,9 +18,9 @@ sia il modello **Kanban**, a seconda delle esigenze del team o del progetto.
 |-------|-----------|
 | [01 — Issue Types e Template](https://github.com/AgicCompany/.github/blob/main/docs/01-issue-types-e-template.md) | Tipi di issue e Issue Form standard |
 | [02 — Creazione progetti da template](https://github.com/AgicCompany/.github/blob/main/docs/02-creazione-progetti-da-template.md) | Clonare i template Scrum/Kanban, agganciare repo |
-| [03 — Viste, filtri e Scrum](https://github.com/AgicCompany/.github/blob/main/docs/03-viste-filtri-scrum.md) | Backlog, sprint, iteration, filtri |
+| [03 — Viste e filtri](https://github.com/AgicCompany/.github/blob/main/docs/03-viste-filtri-scrum.md) | Backlog, board, filtri; sprint/iteration (Scrum) e flusso (Kanban) |
 | [04 — Project Alerts](https://github.com/AgicCompany/.github/blob/main/docs/04-project-alerts.md) | Campo Alert e automazione |
-| [05 — Automazioni di processo](https://github.com/AgicCompany/.github/blob/main/docs/05-automazioni-processo.md) | Digest settimanale, metriche, velocity |
+| [05 — Automazioni di processo](https://github.com/AgicCompany/.github/blob/main/docs/05-automazioni-processo.md) | Digest settimanale, metriche (velocity/throughput) |
 
 ## Risorse chiave
 

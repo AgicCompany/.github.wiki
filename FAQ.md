@@ -27,7 +27,7 @@ Nei progetti Scrum, in genere perché non ha l'**iteration** (sprint) assegnata 
 Segnala item che richiedono attenzione (scaduti, bug critici, bloccati, fermi, in scadenza…). Regole complete nella [guida 04](https://github.com/AgicCompany/.github/blob/main/docs/04-project-alerts.md).
 
 **Da dove arriva il riepilogo settimanale sul progetto?**
-È il **Digest** automatico. Le metriche di velocity sono calcolate anch'esse in automatico. Vedi [guida 05](https://github.com/AgicCompany/.github/blob/main/docs/05-automazioni-processo.md).
+È il **Digest** automatico. Anche le metriche sono calcolate in automatico: **velocity** nei progetti Scrum, **throughput** del flusso nei progetti Kanban. Vedi [guida 05](https://github.com/AgicCompany/.github/blob/main/docs/05-automazioni-processo.md).
 
 ## Progetti
 
