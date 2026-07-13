@@ -5,9 +5,9 @@ Qui trovi **dove** sono le cose; il **come** dettagliato è nelle [guide `docs/`
 
 ## 1. Come lavoriamo, in breve
 
-Gestiamo il lavoro con **GitHub Issues + Projects**, seguendo il modello **Scrum**:
-il lavoro nasce come **issue** (con un tipo: Epic, Feature, User story, Task, Bug, Impediment, Spike),
-viene organizzato in una **board** di progetto e avanza per **stati** e **sprint**.
+Gestiamo il lavoro con **GitHub Issues + Projects**, adottando il modello **Scrum** o **Kanban**
+a seconda del team/progetto: il lavoro nasce come **issue** (con un tipo: Epic, Feature, User story, Task, Bug, Impediment, Spike),
+viene organizzato in una **board** di progetto e avanza per **stati** (e, in Scrum, per **sprint**).
 
 ## 2. Aprire una issue con il template giusto
 

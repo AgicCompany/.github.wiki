@@ -1,7 +1,8 @@
 # Wiki — AgicCompany
 
 Benvenuto/a nello spazio di riferimento per **come lavoriamo con GitHub** in AgicCompany:
-issue, template, progetti (Projects) e automazioni, in coerenza con il modello **Scrum**.
+issue, template, progetti (Projects) e automazioni. Supportiamo sia il modello **Scrum**
+sia il modello **Kanban**, a seconda delle esigenze del team o del progetto.
 
 > 📌 **La fonte di verità tecnica sono le guide nella cartella [`docs/`](https://github.com/AgicCompany/.github/tree/main/docs) del repo `.github`.**
 > Questa wiki serve a **orientarti** e a rispondere alle domande più frequenti: rimanda alle guide, non le sostituisce.
