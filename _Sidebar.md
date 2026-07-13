@@ -1,0 +1,17 @@
+## Wiki AgicCompany
+
+- **[[Home]]**
+- **[[Onboarding]]**
+- **[[FAQ]]**
+
+---
+
+**Guide (`docs/`)**
+- [01 · Issue & Template](https://github.com/AgicCompany/.github/blob/main/docs/01-issue-types-e-template.md)
+- [02 · Progetti da template](https://github.com/AgicCompany/.github/blob/main/docs/02-creazione-progetti-da-template.md)
+- [03 · Viste & Scrum](https://github.com/AgicCompany/.github/blob/main/docs/03-viste-filtri-scrum.md)
+- [04 · Project Alerts](https://github.com/AgicCompany/.github/blob/main/docs/04-project-alerts.md)
+- [05 · Automazioni](https://github.com/AgicCompany/.github/blob/main/docs/05-automazioni-processo.md)
+
+**Risorse**
+- [Board GitHub Adoption](https://github.com/orgs/AgicCompany/projects/10)

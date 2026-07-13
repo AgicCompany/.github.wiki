@@ -1,0 +1,35 @@
+# FAQ
+
+Domande e problemi ricorrenti nell'uso quotidiano. Per approfondimenti, le [guide `docs/`](https://github.com/AgicCompany/.github/tree/main/docs).
+
+## Issue e template
+
+**Come apro una issue con il template corretto?**
+Crea una nuova issue e scegli l'**Issue Form** del tipo giusto (Epic, Feature, User story, Task, Bug, Impediment, Spike). Vedi [guida 01](https://github.com/AgicCompany/.github/blob/main/docs/01-issue-types-e-template.md).
+
+**Che differenza c'è tra i vari tipi di issue?**
+Ogni tipo rappresenta un livello o una natura di lavoro (dall'Epic di alto livello al Task operativo, fino a Bug/Impediment/Spike). Vedi [guida 01](https://github.com/AgicCompany/.github/blob/main/docs/01-issue-types-e-template.md).
+
+## Board e Scrum
+
+**Ho creato una issue ma non la vedo sulla board.**
+Un'issue non compare automaticamente in un progetto: va **aggiunta al progetto** (dal pannello laterale dell'issue, sezione *Projects*, oppure dalla board con *Add item*).
+
+**Cosa significano gli stati (Status)?**
+`Backlog` (da pianificare) → `Ready` (pronta) → `In Progress` (in corso) → `In Review` (in revisione) → `Done` (completata). `Blocked` indica un item fermo per un impedimento.
+
+**Perché il mio item non appare nello sprint corrente?**
+In genere perché non ha l'**iteration** (sprint) assegnata o è ancora in Backlog. Vedi [guida 03](https://github.com/AgicCompany/.github/blob/main/docs/03-viste-filtri-scrum.md).
+
+## Automazioni
+
+**Cos'è il badge 🚨 Alert su alcuni item?**
+Segnala item che richiedono attenzione (scaduti, bug critici, bloccati, fermi, in scadenza…). Regole complete nella [guida 04](https://github.com/AgicCompany/.github/blob/main/docs/04-project-alerts.md).
+
+**Da dove arriva il riepilogo settimanale sul progetto?**
+È il **Digest** automatico. Le metriche di velocity sono calcolate anch'esse in automatico. Vedi [guida 05](https://github.com/AgicCompany/.github/blob/main/docs/05-automazioni-processo.md).
+
+## Progetti
+
+**Come si crea un nuovo progetto?**
+Partendo dai template dell'organizzazione (**agic_scrum_template** o **agic_kanban_template**). Vedi [guida 02](https://github.com/AgicCompany/.github/blob/main/docs/02-creazione-progetti-da-template.md).
