@@ -10,7 +10,7 @@ Crea una nuova issue e scegli l'**Issue Form** del tipo giusto (Epic, Feature, U
 **Che differenza c'è tra i vari tipi di issue?**
 Ogni tipo rappresenta un livello o una natura di lavoro (dall'Epic di alto livello al Task operativo, fino a Bug/Impediment/Spike). Vedi [guida 01](https://github.com/AgicCompany/.github/blob/main/docs/01-issue-types-e-template.md).
 
-## Board e Scrum
+## Board e stati
 
 **Ho creato una issue ma non la vedo sulla board.**
 Un'issue non compare automaticamente in un progetto: va **aggiunta al progetto** (dal pannello laterale dell'issue, sezione *Projects*, oppure dalla board con *Add item*).
@@ -18,8 +18,8 @@ Un'issue non compare automaticamente in un progetto: va **aggiunta al progetto**
 **Cosa significano gli stati (Status)?**
 `Backlog` (da pianificare) → `Ready` (pronta) → `In Progress` (in corso) → `In Review` (in revisione) → `Done` (completata). `Blocked` indica un item fermo per un impedimento.
 
-**Perché il mio item non appare nello sprint corrente?**
-In genere perché non ha l'**iteration** (sprint) assegnata o è ancora in Backlog. Vedi [guida 03](https://github.com/AgicCompany/.github/blob/main/docs/03-viste-filtri-scrum.md).
+**Perché il mio item non appare nello sprint corrente? (Scrum)**
+Nei progetti Scrum, in genere perché non ha l'**iteration** (sprint) assegnata o è ancora in Backlog. Vedi [guida 03](https://github.com/AgicCompany/.github/blob/main/docs/03-viste-filtri-scrum.md). Nei progetti **Kanban** non ci sono sprint: il lavoro scorre tra gli stati della board.
 
 ## Automazioni
 

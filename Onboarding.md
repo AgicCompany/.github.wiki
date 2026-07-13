@@ -28,7 +28,7 @@ una volta aggiunta al progetto, si muove tra gli **stati** (`Backlog → Ready �
 
 - **Alert** 🚨 — badge sugli item che richiedono attenzione (scaduti, bloccati, ecc.).
 - **Digest settimanale** — un riepilogo di stato pubblicato sul progetto.
-- **Velocity / metriche** — calcolo automatico dell'andamento degli sprint.
+- **Velocity / metriche** — calcolo automatico dell'andamento: **velocity** negli sprint (Scrum) o **throughput** del flusso (Kanban).
 
 ➡️ Dettagli: [04 — Project Alerts](https://github.com/AgicCompany/.github/blob/main/docs/04-project-alerts.md) · [05 — Automazioni](https://github.com/AgicCompany/.github/blob/main/docs/05-automazioni-processo.md)
 
