@@ -23,7 +23,7 @@ Ogni progetto ha viste dedicate (Backlog, Board, Roadmap e — nei progetti Scru
 una volta aggiunta al progetto, si muove tra gli **stati** (`Backlog → Ready → In Progress → In Review → Done`, più `Blocked`):
 in **Scrum** l'avanzamento è organizzato per sprint, in **Kanban** il lavoro scorre in continuo tra gli stati.
 
-➡️ Dettagli: [03 — Viste e filtri](https://github.com/AgicCompany/.github/blob/main/docs/03-viste-filtri-scrum.md)
+➡️ Dettagli: [03 — Viste e filtri](https://github.com/AgicCompany/.github/blob/main/docs/03-viste-e-filtri.md)
 
 ## 4. Automazioni che vedrai
 

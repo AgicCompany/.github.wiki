@@ -19,7 +19,7 @@ Un'issue non compare automaticamente in un progetto: va **aggiunta al progetto**
 `Backlog` (da pianificare) → `Ready` (pronta) → `In Progress` (in corso) → `In Review` (in revisione) → `Done` (completata). `Blocked` indica un item fermo per un impedimento.
 
 **Perché il mio item non appare nello sprint corrente? (Scrum)**
-Nei progetti Scrum, in genere perché non ha l'**iteration** (sprint) assegnata o è ancora in Backlog. Vedi [guida 03](https://github.com/AgicCompany/.github/blob/main/docs/03-viste-filtri-scrum.md). Nei progetti **Kanban** non ci sono sprint: il lavoro scorre tra gli stati della board.
+Nei progetti Scrum, in genere perché non ha l'**iteration** (sprint) assegnata o è ancora in Backlog. Vedi [guida 03](https://github.com/AgicCompany/.github/blob/main/docs/03-viste-e-filtri.md). Nei progetti **Kanban** non ci sono sprint: il lavoro scorre tra gli stati della board.
 
 ## Automazioni
 
