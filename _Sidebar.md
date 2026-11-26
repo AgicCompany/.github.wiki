@@ -1,6 +1,7 @@
 ## Wiki AgicCompany
 
 - **[[Home]]**
+- **[[Novità status nativo|Novita-status-nativo-delle-issue]]**
 - **[[Onboarding]]**
 - **[[FAQ]]**
 
