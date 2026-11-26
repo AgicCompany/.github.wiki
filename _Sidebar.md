@@ -1,7 +1,8 @@
 ## Wiki AgicCompany
 
 - **[[Home]]**
-- **[[Novità status nativo|Novita-status-nativo-delle-issue]]**
+- **[[Novità]]**
+  - [[Status nativo delle issue|Status-nativo-delle-issue]] (26/11/2026)
 - **[[Onboarding]]**
 - **[[FAQ]]**
 

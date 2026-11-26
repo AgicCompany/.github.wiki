@@ -9,7 +9,7 @@ sia il modello **Kanban**, a seconda delle esigenze del team o del progetto.
 
 ## Da dove iniziare
 
-- 🆕 **[[Novità: status nativo delle issue|Novita-status-nativo-delle-issue]]** — cosa cambia dal 26/11/2026 per stati e item bloccati.
+- 🆕 **[[Novità]]** — cambi allo standard GitHub di AgicCompany (ultima: status nativo delle issue, 26/11/2026).
 - 🚀 **[[Onboarding]]** — sei nuovo/a? Parti da qui.
 - ❓ **[[FAQ]]** — domande e problemi ricorrenti nell'uso quotidiano.
 
