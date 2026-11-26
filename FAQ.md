@@ -13,10 +13,10 @@ Ogni tipo rappresenta un livello o una natura di lavoro (dall'Epic di alto livel
 ## Board e stati
 
 **Ho creato una issue ma non la vedo sulla board.**
-Un'issue non compare automaticamente in un progetto: va **aggiunta al progetto** (dal pannello laterale dell'issue, sezione *Projects*, oppure dalla board con *Add item*).
+Collegare la repo al progetto non basta. L'issue arriva sulla board da sola solo se nel progetto è attivo il workflow **Auto-add to project** per quella repo (si configura a mano, da *⋯ → Workflows*). Altrimenti va **aggiunta al progetto** dal pannello laterale dell'issue (sezione *Projects*) oppure dalla board con *Add item*. Vedi [guida 02](https://github.com/AgicCompany/.github/blob/main/docs/02-creazione-progetti-da-template.md#popolamento-automatico-del-board-auto-add-to-project).
 
 **Cosa significano gli stati (Status)?**
-`Backlog` (da pianificare) → `Ready` (pronta) → `In Progress` (in corso) → `In Review` (in revisione) → `Done` (completata). `Blocked` indica un item fermo per un impedimento.
+Sono gli stati nativi delle issue GitHub (public preview): `Backlog` (da analizzare) → `Todo` (pianificata o assegnata) → `In progress` (in corso) → `In review` (in revisione) → `Done` (completata). `Not planned` e `Duplicate` chiudono l'issue senza lavoro. Un item fermo per un impedimento non cambia stato: ha il campo **Blocked** = `Yes`. Vedi [guida 03](https://github.com/AgicCompany/.github/blob/main/docs/03-viste-e-filtri.md#stati-status-nativo-delle-issue).
 
 **Perché il mio item non appare nello sprint corrente? (Scrum)**
 Nei progetti Scrum, in genere perché non ha l'**iteration** (sprint) assegnata o è ancora in Backlog. Vedi [guida 03](https://github.com/AgicCompany/.github/blob/main/docs/03-viste-e-filtri.md). Nei progetti **Kanban** non ci sono sprint: il lavoro scorre tra gli stati della board.

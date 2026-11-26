@@ -20,8 +20,13 @@ dei campi necessari.
 ## 3. Lavorare sulla board di progetto
 
 Ogni progetto ha viste dedicate (Backlog, Board, Roadmap e — nei progetti Scrum — Sprint). La tua issue,
-una volta aggiunta al progetto, si muove tra gli **stati** (`Backlog → Ready → In Progress → In Review → Done`, più `Blocked`):
+una volta aggiunta al progetto, si muove tra gli **stati** (`Backlog → Todo → In progress → In review → Done`;
+chiusa senza lavoro: `Not planned` o `Duplicate`):
 in **Scrum** l'avanzamento è organizzato per sprint, in **Kanban** il lavoro scorre in continuo tra gli stati.
+
+Lo stato è lo **status nativo dell'issue** (menu in alto nella pagina dell'issue, funzione GitHub in
+**public preview**, non GA): la colonna della board si aggiorna da sola e viceversa. Un item bloccato
+resta nel suo stato e ha il campo **Blocked** = `Yes` nella sidebar dell'issue.
 
 ➡️ Dettagli: [03 — Viste e filtri](https://github.com/AgicCompany/.github/blob/main/docs/03-viste-e-filtri.md)
 
