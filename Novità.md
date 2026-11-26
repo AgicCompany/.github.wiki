@@ -4,4 +4,5 @@ Qui trovi le novità sul modo di lavorare con GitHub in AgicCompany: cambi allo 
 
 | Data | Novità | Chi riguarda |
 |---|---|---|
+| 26/11/2026 | [[Grafici Insights nei template\|Grafici-Insights-nei-template]] — i nuovi progetti creati dai template hanno già grafici Insights pronti (velocity o flusso, carico per persona, bug, alert) | Chi crea e segue un progetto |
 | 26/11/2026 | [[Status nativo delle issue\|Status-nativo-delle-issue]] — lo stato appartiene all'issue, 7 stati uguali in tutti i progetti, campo **Blocked** al posto della label `blocked` | Chi lavora con issue e board di progetto |
