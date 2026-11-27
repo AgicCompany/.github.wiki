@@ -1,12 +1,12 @@
 # Grafici Insights nei template
 
-**Data:** 26/11/2026 · **Riguarda:** chi crea un nuovo progetto dai template e chi lo segue (team lead, project manager).
+**Data:** 26/11/2026 · **Riguarda:** chi lavora su un progetto e chi lo segue (team lead, project manager).
 
 ## In breve
 
 - I template di progetto **agic_scrum** e **agic_kanban** contengono ora grafici **Insights** già configurati.
 - Quando crei un progetto da un template, i grafici vengono copiati insieme a viste e campi: li trovi subito nella scheda **Insights** del progetto.
-- I progetti creati **prima del 26/11/2026** non li ricevono: la copia del template avviene una sola volta, al momento della creazione. Se ti servono, puoi ricrearli a mano con la configurazione indicata nella [guida 05](https://github.com/AgicCompany/.github/blob/main/docs/05-automazioni-processo.md#grafici-interattivi-insights-nei-template).
+- Gli stessi grafici sono stati creati anche sui **progetti esistenti** (26–27/11/2026), al posto del grafico generico "Chart 1". I progetti senza i campi Severity, Priority e 🚨 Alert hanno solo i grafici che non li usano. Se un progetto non li ha, puoi ricrearli a mano con la configurazione indicata nella [guida 05](https://github.com/AgicCompany/.github/blob/main/docs/05-automazioni-processo.md#grafici-interattivi-insights-nei-template).
 
 ## I grafici
 
