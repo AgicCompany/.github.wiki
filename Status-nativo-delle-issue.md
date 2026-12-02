@@ -64,7 +64,7 @@ Gli stati delle issue sono stati convertiti in automatico. Le issue chiuse non s
 
 ## Cosa non cambia
 
-Tipi di issue, Issue Form, campi (Priority, Severity, Effort…), viste dei progetti, alert e digest restano come prima.
+Tipi di issue, Issue Form, campi (Priority, Severity, Effort…), viste dei progetti, alert e digest restano come prima. Dal 01/12/2026 Priority, Severity, Effort level e le date hanno un solo valore sull'issue: vedi [[Campi di pianificazione sull'issue|Campi-di-pianificazione-sull-issue]].
 
 ## Approfondimenti
 

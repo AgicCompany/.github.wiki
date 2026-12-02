@@ -2,6 +2,7 @@
 
 - **[[Home]]**
 - **[[Novità]]**
+  - [[Campi di pianificazione sull'issue|Campi-di-pianificazione-sull-issue]] (01/12/2026)
   - [[Grafici Insights nei template|Grafici-Insights-nei-template]] (26/11/2026)
   - [[Status nativo delle issue|Status-nativo-delle-issue]] (26/11/2026)
 - **[[Onboarding]]**

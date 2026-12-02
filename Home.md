@@ -9,7 +9,7 @@ sia il modello **Kanban**, a seconda delle esigenze del team o del progetto.
 
 ## Da dove iniziare
 
-- 🆕 **[[Novità]]** — cambi allo standard GitHub di AgicCompany (ultime: status nativo delle issue e grafici Insights nei template, 26/11/2026).
+- 🆕 **[[Novità]]** — cambi allo standard GitHub di AgicCompany (ultime: campi di pianificazione sull'issue, 01/12/2026; status nativo delle issue e grafici Insights nei template, 26/11/2026).
 - 🚀 **[[Onboarding]]** — sei nuovo/a? Parti da qui.
 - ❓ **[[FAQ]]** — domande e problemi ricorrenti nell'uso quotidiano.
 
