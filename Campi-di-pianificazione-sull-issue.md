@@ -36,7 +36,7 @@ I filtri non cambiano: per esempio `priority:High`, `severity:"1 - Critical"` e 
 3. I campi del board sono stati sostituiti dai campi dell'issue con lo stesso nome.
 4. Colonne delle viste, card della Board, Roadmap e grafico "Bug per severità" sono stati ricollegati e verificati.
 
-Progetti aggiornati: 34 progetti di lavoro e i template [agic_scrum](https://github.com/orgs/AgicCompany/projects/8) e [agic_kanban](https://github.com/orgs/AgicCompany/projects/9). I nuovi progetti creati dai template hanno già i campi dell'issue.
+Progetti aggiornati: 35 progetti di lavoro e i template [agic_scrum](https://github.com/orgs/AgicCompany/projects/8) e [agic_kanban](https://github.com/orgs/AgicCompany/projects/9). I nuovi progetti creati dai template hanno già i campi dell'issue.
 
 ## Cosa non cambia
 
