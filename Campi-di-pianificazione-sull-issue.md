@@ -12,7 +12,7 @@
 
 Fino a oggi questi campi esistevano due volte: come campo del board di progetto e come campo dell'issue (Issue Field di organizzazione). Le due copie potevano avere valori diversi, e alert, digest e grafici leggevano solo il campo del board. Un valore impostato dalla barra laterale dell'issue non generava alert.
 
-Ora resta solo il campo dell'issue, come per lo stato (vedi [[Status nativo delle issue|Status-nativo-delle-issue]]), la stima **Effort (numeric)** e il campo **Blocked**.
+Ora resta solo il campo dell'issue, come per lo stato (vedi [[Status nativo delle issue|Status-nativo-delle-issue]]), la stima **Effort (numeric)** (story point oppure ore) e il campo **Blocked**.
 
 ## Dove li trovi
 
@@ -36,7 +36,7 @@ I filtri non cambiano: per esempio `priority:High`, `severity:"1 - Critical"` e 
 3. I campi del board sono stati sostituiti dai campi dell'issue con lo stesso nome.
 4. Colonne delle viste, card della Board, Roadmap e grafico "Bug per severità" sono stati ricollegati e verificati.
 
-Progetti aggiornati: 35 progetti di lavoro e i template [agic_scrum](https://github.com/orgs/AgicCompany/projects/8) e [agic_kanban](https://github.com/orgs/AgicCompany/projects/9). I nuovi progetti creati dai template hanno già i campi dell'issue.
+Progetti aggiornati: tutti i progetti di lavoro creati dai template standard e i template [agic_scrum](https://github.com/orgs/AgicCompany/projects/8) e [agic_kanban](https://github.com/orgs/AgicCompany/projects/9). I nuovi progetti creati dai template hanno già i campi dell'issue.
 
 ## Cosa non cambia
 
